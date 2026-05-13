@@ -33,6 +33,10 @@
     font-size: 1.6em;
     line-height: 1.2em;
     margin: 1em 0;
+    overflow: visible;
+    text-overflow: clip;
+    white-space: normal;
+    overflow-wrap: break-word;
   } 
   h2 {
     font-size: 1.2em;
